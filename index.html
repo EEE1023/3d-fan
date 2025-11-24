@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Electric Fan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Indoor Room -->
+    <div class="indoor-room">
+        <!-- Window showing outdoor -->
+        <div class="window">
+            <div class="window-frame"></div>
+            <div class="outdoor-scene">
+                <!-- Hot Sun -->
+                <div class="sun">☀️</div>
+
+                <!-- Heat Waves -->
+                <div class="heat-waves">
+                    <div class="wave w1"></div>
+                    <div class="wave w2"></div>
+                    <div class="wave w3"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="room">
+            <div class="fan-container">
+                <!-- The part that oscillates -->
+                <div class="fan-assembly" id="fan-assembly">
+                    <div class="fan-motor"></div>
+                    <div class="fan-head">
+                        <div class="cage-back"></div>
+                        <div class="blades" id="blades">
+                            <div class="blade blade-1"></div>
+                            <div class="blade blade-2"></div>
+                            <div class="blade blade-3"></div>
+                            <div class="center-cap"></div>
+                        </div>
+                        <div class="cage-front">
+                            <div class="logo">WIND</div>
+                            <!-- Ribbons -->
+                            <div class="ribbon ribbon-1"></div>
+                            <div class="ribbon ribbon-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Static Base -->
+                <div class="fan-neck"></div>
+                <div class="fan-base">
+                    <div class="controls-row">
+                        <div class="controls">
+                            <button class="btn off active" onclick="setSpeed(0)">OFF</button>
+                            <button class="btn" onclick="setSpeed(1)">1</button>
+                            <button class="btn" onclick="setSpeed(2)">2</button>
+                            <button class="btn" onclick="setSpeed(3)">3</button>
+                        </div>
+                    </div>
+
+                    <div class="controls-row extra-controls">
+                        <div class="control-group">
+                            <label class="switch">
+                                <input type="checkbox" id="swing-toggle" onchange="toggleSwing()">
+                                <span class="slider round"></span>
+                            </label>
+                            <span>SWING</span>
+                        </div>
+
+                        <div class="control-group">
+                            <input type="range" min="-20" max="20" value="0" class="tilt-slider" id="tilt-slider"
+                                oninput="setTilt(this.value)">
+                            <span>TILT</span>
+                        </div>
+
+                        <div class="control-group">
+                            <button class="btn-icon" onclick="toggleNightMode()">🌙</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Dog -->
+            <div class="dog-container">
+                <div class="dog">
+                    <div class="dog-head">
+                        <div class="dog-ears">
+                            <div class="ear left"></div>
+                            <div class="ear right"></div>
+                        </div>
+                        <div class="dog-face">
+                            <div class="eyes">
+                                <div class="eye left"></div>
+                                <div class="eye right"></div>
+                            </div>
+                            <div class="nose"></div>
+                            <div class="mouth">
+                                <div class="tongue"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dog-body"></div>
+                    <div class="sweat-drops">
+                        <div class="drop d1">💧</div>
+                        <div class="drop d2">💧</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sofa with Girl -->
+            <div class="sofa-container">
+                <div class="sofa">
+                    <div class="sofa-back"></div>
+                    <div class="sofa-seat"></div>
+                    <div class="sofa-arm left-arm"></div>
+                    <div class="sofa-arm right-arm"></div>
+                </div>
+
+                <div class="girl">
+                    <div class="girl-head">
+                        <div class="hair"></div>
+                        <div class="face">
+                            <div class="eyes">
+                                <div class="eye"></div>
+                                <div class="eye"></div>
+                            </div>
+                            <div class="smile"></div>
+                        </div>
+                    </div>
+                    <div class="girl-body"></div>
+                    <div class="girl-legs">
+                        <div class="leg"></div>
+                        <div class="leg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- Close indoor-room -->
+    <script src="script.js"></script>
+</body>
+
+</html>
